@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas2D STG Demo</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            background-color: #222;
+            overflow: hidden;
+        }
+
+        canvas#gameApp {
+            width: 700px;
+            height: 700px;
+            transform: perspective(500px) rotateX(35deg);
+            border: 1px solid #000;
+            background-color: #111;
+        }
+
+        canvas#gameElements {
+            position: fixed;
+            left: 0;
+            top: 0;
+            border: 1px solid #555;
+        }
+
+        #tip {
+            position: fixed;
+            text-align: center;
+            bottom: 0px;
+            color: #FFFFFF33;
+            font-family: Arial;
+            padding-bottom: 10px;
+        }
+
+        #head {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            color: #FFFFFF55;
+            font-family: Arial;
+            padding: 10px;
+            font-size: 24px;
+        }
+
+        #head span {
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="gameApp" width="1000" height="1000"></canvas>
+    <div id="tip"> left / right / top / bottom / space </div>
+    <div id="head"> STG Prototype<br><span> without framework by William77</span></div>
+    <script type="module" src="./index.js"></script>
+</body>
+
+</html>

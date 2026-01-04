@@ -1,4 +1,4 @@
-import { XBG } from "./engineX/XBg.js"
+import { XBG } from "./engineX/XBG.js"
 import { XEnemy } from "./engineX/XEnemy.js"
 import { XPlayer } from "./engineX/XPlayer.js"
 import { XStarLines } from "./engineX/XStarLines.js"
